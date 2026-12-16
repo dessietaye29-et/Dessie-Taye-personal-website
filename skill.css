@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 7%;
+    background: #101828;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    border-bottom: 2px solid #00d4ff;
+}
+
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    color: #00d4ff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.navbar .logo {
+    margin-right: 130px;
+}
+
+
+.navbar ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin-left: 500px;
+}
+
+.navbar ul li {
+    margin-left: 10px;
+
+}
+
+.navbar ul li a {
+    font-size: 16px;
+    color: #00d4ff;
+    font-weight: 600;
+    transition: .2 ease-in-out;
+
+
+}
+
+.navbar ul li a:hover {
+    font-size: 16px;
+    color: #fff;
+    text-decoration: #00d4ff underline solid;
+
+
+}
+
+a {
+    text-decoration: none;
+}
+
+.skills {
+    min-height: 100vh;
+    padding: 90px 8%;
+    background: linear-gradient(135deg, #eaf3f8, #f8f5ef);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #00d4ff;
+    margin-bottom: 15px;
+}
+
+.section-title h1 span {
+    color: #8054D6;
+}
+
+.section-title p {
+    line-height: 1.8;
+    color: #30245B;
+    letter-spacing: 1.5px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.skill-card {
+    background: #00d4ff;
+    padding: 35px 28px;
+    border-radius: 18px;
+    border: 1px solid #e2eaf0;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #30245B;
+}
+
+.skill-card h2 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #8054D6;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #fff;
+    letter-spacing: 1.5px;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 9px;
+    background: #e8edf2;
+    border-radius: 20px;
+    margin-top: 25px;
+    overflow: hidden;
+}
+
+.skill-name {
+    display: block;
+    margin-top: 12px;
+    color: #8054D6;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.footer {
+    background: #101828;
+    color: #fff;
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-type h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+
+}
+
+.footer-type h3 {
+    color: #C4A7FF;
+    margin-bottom: 15px
+}
+
+.footer-type p {
+    color: #E5DDF8;
+    line-height: 1.5;
+}
+
+.footer-link,
+.footer-socials {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+
+.footer-content a {
+    color: #E5DDF8;
+    transition: 0.3s ease;
+}
+
+.footer-content a:hover {
+    color: #C4A7FF;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+}
