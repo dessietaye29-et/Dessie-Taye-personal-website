@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 7%;
+    background: #101828;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    border-bottom: 2px solid #00d4ff;
+}
+
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    color: #00d4ff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.navbar .logo {
+    margin-right: 130px;
+}
+
+
+.navbar ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin-left: 250px;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+
+}
+
+.navbar ul li a {
+    font-size: 16px;
+    color: #00d4ff;
+    font-weight: 600;
+    transition: .2 ease-in-out;
+
+
+}
+
+.navbar ul li a:hover {
+    font-size: 16px;
+    color: #fff;
+    text-decoration: #00d4ff underline solid;
+
+
+}
+
+a {
+    text-decoration: none;
+}
+
+.contact-section {
+    min-height: 100vh;
+    padding: 80px 8%;
+    background-color: #F4F0FF;
+}
+
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.contact-heading h1 {
+    font-size: 42px;
+    color: #C4A7FF;
+    margin-bottom: 15px;
+}
+
+.contact-heading h1 span {
+    color: #00d4ff;
+}
+
+.contact-heading p {
+    font-size: 17px;
+    color: #164e63;
+    letter-spacing: 1.5px;
+}
+
+.contact-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 35px;
+}
+
+.contact-info {
+    background: #fff;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 10px 30px #C4A7FF;
+    padding-left: 20px;
+    border: 2px solid #7952e8;
+}
+
+.contact-info h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #00d4ff;
+}
+
+.contact-info>p {
+    line-height: 1.8;
+    color: #164e63;
+    letter-spacing: 1.2px;
+}
+
+.info-item {
+    margin-top: 35px;
+}
+
+.info-item h3 {
+    font-size: 18px;
+    margin-bottom: 14px;
+    color: #ffa7c3;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.info-item p {
+    line-height: 1.8;
+    letter-spacing: 1.2px;
+    color: #101828;
+}
+
+.info-item a {
+    color: #164e63;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.info-item a:hover {
+    color: #00d4ff;
+}
+
+.contact-form {
+    background: #F4F0FF;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px #164e63;
+    border: 2px solid #7952e8;
+}
+
+.contact-form h2 {
+    color: #00d4ff;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 20px;
+    border: 1px solid #d5e2e8;
+    border-radius: 10px;
+    background: #f8fbfc;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #0d9488;
+    background: white;
+    box-shadow: 0 0 0 3px #C4A7FF;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    background: #00d4ff;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #164e63;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px #C4A7FF;
+}
+
+.footer {
+    background: #101828;
+    color: #fff;
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-type h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+
+}
+
+.footer-type h3 {
+    color: #C4A7FF;
+    margin-bottom: 15px
+}
+
+.footer-type p {
+    color: #E5DDF8;
+    line-height: 1.5;
+}
+
+.footer-link,
+.footer-socials {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+
+.footer-content a {
+    color: #E5DDF8;
+    transition: 0.3s ease;
+}
+
+.footer-content a:hover {
+    color: #C4A7FF;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+}

@@ -1,0 +1,290 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 7%;
+    background: #101828;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    border-bottom: 2px solid #00d4ff;
+}
+
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    color: #00d4ff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+.navbar .logo {
+    margin-right: 130px;
+}
+
+
+.navbar ul {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    margin-left: 250px;
+
+}
+
+.navbar ul li {
+    margin-left: 20px;
+
+}
+
+.navbar ul li a {
+    font-size: 16px;
+    color: #00d4ff;
+    font-weight: 600;
+    transition: 0.3s ease-in-out;
+
+
+}
+
+.navbar ul li a:hover {
+    font-size: 16px;
+    color: #fff;
+    text-decoration: #00d4ff underline solid;
+
+
+}
+
+a {
+    text-decoration: none;
+}
+
+.home {
+    min-height: 100vh;
+    padding: 120px 7% 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F4F0FF;
+    gap: 40px;
+
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h3 {
+    font-size: 24px;
+    margin-bottom: 14px;
+    color: #30245B;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.home-content h1 {
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 14px;
+    color: #00d4ff;
+
+
+}
+
+.home-content h3 span {
+    color: #8054D6;
+}
+
+.home-content p {
+    color: #655D7D;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 60px;
+    transition: 0.5 ease-in;
+}
+
+.home-buttons .btn {
+    background-color: #30245B;
+    color: #FFFFFF;
+    padding: 14px 28px;
+    font-size: 16px;
+    border-radius: 10px;
+    transition: 0.5s ease-in;
+
+}
+
+.home-buttons .btn1 {
+    background-color: #00d4ff;
+    color: #FFFFFF;
+    padding: 14px 28px;
+    font-size: 16px;
+    border-radius: 10px;
+    transition: 0.5s ease-in;
+
+}
+
+.home-buttons .btn:hover {
+    background-color: #00d4ff;
+    color: #8054D6;
+    padding: 14px 28px;
+    font-size: 16px;
+    border-radius: 10px;
+
+}
+
+.home-buttons .btn1:hover {
+    background-color: #30245B;
+    color: #FFFFFF;
+    padding: 14px 28px;
+    font-size: 16px;
+    border-radius: 10px;
+
+}
+
+.home-image {
+    width: 350px;
+    height: 350px;
+}
+
+.my-images {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #00d4ff;
+    box-shadow: 0 0 30px #8054D6;
+}
+
+.my-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.footer {
+    background: #101828;
+    color: #fff;
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-type h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+
+}
+
+.footer-type h3 {
+    color: #C4A7FF;
+    margin-bottom: 15px
+}
+
+.footer-type p {
+    color: #E5DDF8;
+    line-height: 1.5;
+}
+
+.footer-link,
+.footer-socials {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+
+.footer-content a {
+    color: #E5DDF8;
+    transition: 0.3s ease;
+}
+
+.footer-content a:hover {
+    color: #C4A7FF;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer {
+    background: #101828;
+    color: #fff;
+    padding: 60px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-type h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+
+}
+
+.footer-type h3 {
+    color: #C4A7FF;
+    margin-bottom: 15px
+}
+
+.footer-type p {
+    color: #E5DDF8;
+    line-height: 1.5;
+}
+
+.footer-link,
+.footer-socials {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+
+.footer-content a {
+    color: #E5DDF8;
+    transition: 0.3s ease;
+}
+
+.footer-content a:hover {
+    color: #C4A7FF;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+}
